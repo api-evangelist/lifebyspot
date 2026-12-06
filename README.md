@@ -1,4 +1,4 @@
-# Lifebyspot
+# Spot Insurance
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,142 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Lifebyspot is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/lifebyspot
+Spot Insurance provides embedded financial protection solutions for experience‑based businesses, offering refund coverage, travel and injury insurance. The company helps partners streamline operations, protect revenue, and enhance customer trust through API‑driven integrations. Based in Austin, Texas, Spot Insurance serves a global market of active‑lifestyle brands.
+
+**Areas:** Company · Insurance · Embedded · API · Financial
+
+## Spot Insurance on APIs.io
+
+Everything profiled for Spot Insurance is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/lifebyspot/](https://apis.io/providers/lifebyspot/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Enrollments](https://apis.io/apis/lifebyspot/enrollments/) — Spot Platform Enrollments API
+- [Events](https://apis.io/apis/lifebyspot/events/) — Spot Platform Events API
+- [Spot Insurance Bearer Token API](https://apis.io/apis/lifebyspot/lifebyspot-bearer-token-api/) — The Bearer Token API from Spot Insurance, for bearer token.
+- [Spot Insurance Quote v1 API](https://apis.io/apis/lifebyspot/lifebyspot-quote-v1-api/) — The Quote v1 API from Spot Insurance, for quote v1.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Lifebyspot Webhooks](https://apis.io/asyncapis/lifebyspot/lifebyspot-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Spot Insurance Agentic Access](https://apis.io/agentic-access/lifebyspot/lifebyspot-agentic-access/)
+
+#### JSON Schema (13)
+
+The data models the API reads and writes.
+
+- [BatchQuoteAcceptRequestDto](https://apis.io/schemas/lifebyspot/lifebyspot-batch-quote-accept-request-dto/)
+- [BatchQuoteAcceptResponseDto](https://apis.io/schemas/lifebyspot/lifebyspot-batch-quote-accept-response-dto/)
+- [BatchQuoteDeclineResponseDto](https://apis.io/schemas/lifebyspot/lifebyspot-batch-quote-decline-response-dto/)
+- [BatchQuoteRequestDto](https://apis.io/schemas/lifebyspot/lifebyspot-batch-quote-request-dto/)
+- [BatchQuoteResponseDto](https://apis.io/schemas/lifebyspot/lifebyspot-batch-quote-response-dto/)
+- [BatchRequoteAcceptResponseDto](https://apis.io/schemas/lifebyspot/lifebyspot-batch-requote-accept-response-dto/)
+- [EnrollmentResultDto](https://apis.io/schemas/lifebyspot/lifebyspot-enrollment-result-dto/)
+- [EventCancelDto](https://apis.io/schemas/lifebyspot/lifebyspot-event-cancel-dto/)
+- [EventUpdateDto](https://apis.io/schemas/lifebyspot/lifebyspot-event-update-dto/)
+- [OAuthTokenRequestDto](https://apis.io/schemas/lifebyspot/lifebyspot-oauth-token-request-dto/)
+- [OAuthTokenResponseDto](https://apis.io/schemas/lifebyspot/lifebyspot-oauth-token-response-dto/)
+- [OmniEnrollmentCancelDto](https://apis.io/schemas/lifebyspot/lifebyspot-omni-enrollment-cancel-dto/)
+- [OmniEnrollmentUpdateDto](https://apis.io/schemas/lifebyspot/lifebyspot-omni-enrollment-update-dto/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Lifebyspot Context](https://apis.io/jsonld/lifebyspot/lifebyspot-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Spot Insurance API Rules](https://apis.io/rules/lifebyspot/lifebyspot-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Spot Insurance Authentication](https://apis.io/security/lifebyspot/lifebyspot-authentication/)
+- [Spot Insurance Domain Security](https://apis.io/security/lifebyspot/lifebyspot-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.getspot.com)
+- [Documentation](https://docs.getspot.com/)
+- [Getting started](https://docs.getspot.com/docs/widget-quickstart)
+- [API reference](https://docs.getspot.com/reference)
+- [Blog](https://www.getspot.com/blog)
+- [Terms of service](https://www.getspot.com/terms)
+- [Privacy policy](https://www.getspot.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 49.0** — developing · rubric 0.30.0 · scored 2026-12-05
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.4 |
+| Contract quality | 67.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 7.1 |
+| Developer ergonomics | 56.4 |
+| Access clarity | 17.0 |
+
+**Agent readiness 46.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 16.7** — Insurance
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lifebyspot/](https://apis.io/providers/lifebyspot/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Spot Insurance: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/lifebyspot/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
